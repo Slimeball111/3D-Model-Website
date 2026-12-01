@@ -201,4 +201,42 @@ Choosing Software stuff
     align-items: center;
     margin-top: 40px;
     margin-bottom: 40px;
+    
+}
+
+table, th, td {
+
+border: 1px solid black;
+border-collapse: collapse;
+padding: 10px;
+
+
+}
+
+
+.ImageCenter {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 400px;
+    height: auto;
+}
+
+
+.VideoLink {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 400px;
+    height: auto;
+}
+
+
+
+#Center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 400px;
+    height: auto;
 }
