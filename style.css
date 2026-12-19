@@ -1,5 +1,14 @@
 @import url('https://googleapis.com');
 
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
 body {
   background-color: rgb(236, 236, 238);
   font-family: "Montserrat", sans-serif;
@@ -35,6 +44,8 @@ h1 {
     text-align: right;
 
     margin-right:250px;
+
+   
     
 }
 
@@ -44,7 +55,7 @@ h1 {
     margin-left: 40px;
     margin-bottom: 20px;
     width: 100%;
-    Max-width: 350px;
+    max-width: 350px;
     height: auto;
 }
 
@@ -61,19 +72,18 @@ h2 {
 #ParaLeft {
    
     font-size: 20px;
-    display: flex;
     justify-content: left;
-    align-items: top;
     margin-left:40px;
     margin-top: 40px;
-    width: 400px;
-    overflow:auto;
+    width: calc(100% - 40px);
+    max-width: 400px;
 }
 
 #ImageRight {
      display: block;
     margin-left: auto;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     height: auto;
 }
 
@@ -98,11 +108,20 @@ h2 {
 }
     */
 
+
+
+/*
+idk about width: 100%;
+    max-width: 800px;
+    below
+    */
+
 .LinkText {
  display: flex;
  justify-content: center;
     padding: 20px;
-    width: auto;
+    width: 100%;
+    max-width: 800px;
     height:auto;
     gap:20px;
 
@@ -159,7 +178,8 @@ video tutorials stuff
     margin-right: auto;
    
     font-size: 20px;
-width:500px;
+width: 100%;
+    max-width: 400px;
 }
 
 
@@ -190,12 +210,16 @@ ul {
 
 /*
 Modeling Tips stuff
+
+margin: 20px auto;
+
 */
 li {
     
     font-size: 20px;
     width: fit-content; 
-    margin: 20px auto;
+    margin-left:60px;
+    margin-right:60px;
     list-style-type: disc;
     line-height: 1.5
 }
@@ -231,7 +255,8 @@ padding: 10px;
     display: block;
     margin-left: auto;
     margin-right: auto;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     height: auto;
 }
 
@@ -240,7 +265,8 @@ padding: 10px;
     display: block;
     margin-left: auto;
     margin-right: auto;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     height: auto;
 }
 
@@ -250,12 +276,25 @@ padding: 10px;
     display: block;
     margin-left: auto;
     margin-right: auto;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     height: auto;
 }
 
 .Logo {
     display: block;
     width: 200px;
+    height: auto;
+}
+
+
+
+
+.SoftwareDescription {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 400px;
     height: auto;
 }
