@@ -13,7 +13,7 @@
 
 
 body {
-  background-color: rgb(236, 236, 238);
+  background-color: rgb(10, 172, 231);
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
@@ -60,6 +60,7 @@ flex: 1;
     width: 100%;
     max-width: 350px;
     height: auto;
+    border-radius: 50px;
 }
 
 h2 {
@@ -84,6 +85,7 @@ h2 {
     width: 100%;
     max-width: 400px;
     height: auto;
+     border-radius: 50px;
 }
 
 #Resources {
@@ -315,6 +317,7 @@ padding: 10px;
     display: block;
     width: 200px;
     height: auto;
+     border-radius: 50px;
 }
 
 
@@ -345,6 +348,7 @@ padding: 10px;
     max-width: 400px;
     height: auto;
 }
+
 
 
 
