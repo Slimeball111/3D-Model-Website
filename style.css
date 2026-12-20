@@ -235,6 +235,22 @@ li {
 
 
 
+.Citation-List {
+    width: 100%; 
+    margin: 0 auto;
+    list-style-type: disc;
+    
+    font-size: 20px;
+    gap: 20px;
+}
+
+/*
+citation class li and ul ^^^^^^^
+*/
+
+
+
+
 /*
 Choosing Software stuff 
 */
