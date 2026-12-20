@@ -1,7 +1,7 @@
 
 
 
-@import url('https://googleapis.com');
+@import url('https://googleapis.com/css2?family=Montserrat&display=swap');
 
 
 * {
@@ -30,7 +30,6 @@ h1 {
     font-size: 50px;
      display: flex;
      justify-content: center;
-    align-items: top;
 
 }
 
