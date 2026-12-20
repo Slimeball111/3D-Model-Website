@@ -233,7 +233,13 @@ li {
     line-height: 1.5
 }
 
-
+#H3-Cite {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
 
 .Citation-List {
     width: 100%; 
@@ -313,6 +319,23 @@ padding: 10px;
 }
 
 
+.Feedback {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    text-align: right;
+}
+
+
+
+
+
+
+
+
 
 
 .SoftwareDescription {
@@ -373,6 +396,6 @@ padding: 10px;
 
   .CiteText {
     padding: 10px;
-    font-size: 14px; /* Slightly smaller text so citations fit cleanly */
+    font-size: 10px; /* Slightly smaller text so citations fit cleanly */
   }
 }
